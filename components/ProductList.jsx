@@ -17,7 +17,7 @@ export default function ProductList({ products }) {
     },
     mobile: {
       breakpoint: { max: 464, min: 0 },
-      items: 2,
+      items: 1,
       slidesToSlide: 1, // optional, default to 1.
     },
   };
@@ -29,8 +29,8 @@ export default function ProductList({ products }) {
       responsive={responsive}
       ssr={true} // means to render carousel on server-side.
       infinite={true}
-      autoPlay={true}
-      autoPlaySpeed={1000}
+      autoPlay={false}
+      //autoPlaySpeed={1000}
       keyBoardControl={true}
       customTransition="all .5"
       transitionDuration={500}
